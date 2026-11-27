@@ -1,6 +1,10 @@
-See [description in English below](#salutespeech-integration-for-home-assistant) 👇
-<br>
-<br>
+> [!WARNING]
+> С 15 июля 2026 года [прекращена продажа новых пакетов и продление Freemium тарифа для физических лиц](https://developers.sber.ru/docs/ru/salutespeech/tariffs/individual-tariffs). Все ранее приобретенные пакеты будут доступны до конца срока их действия или до момента полного исчерпания лимита по ним.
+
+> [!TIP]
+> В качестве альтернативы: [black-roland/homeassistant-yandex-speechkit](https://github.com/black-roland/homeassistant-yandex-speechkit).
+
+---
 
 # Интеграция SaluteSpeech для Home Assistant
 
